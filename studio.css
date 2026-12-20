@@ -68,6 +68,10 @@ button:disabled { opacity: .72; cursor: wait; }
 #status.error { color: #ffadb8; }
 .cloud-help { margin-top: 12px; font-size: .82rem; }
 .cloud-help a { color: var(--accent); }
+.cloud-account { display: flex; align-items: center; flex-wrap: wrap; gap: 8px 12px; margin-bottom: 18px; }
+.cloud-account button { background: var(--surface); color: var(--accent); border-color: var(--border); padding: 6px 12px; font-size: .86rem; }
+.cloud-account button:hover:not(:disabled) { background: #352944; }
+.cloud-account p { font-size: .86rem; }
 .output { margin-top: 18px; }
 .playback { display: flex; align-items: center; gap: 12px; flex-wrap: wrap; }
 .playback audio { flex: 1 1 230px; max-width: 100%; }

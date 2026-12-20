@@ -1,0 +1,10 @@
+{
+  "client_id": "https://tusharpatil2005.github.io/voice-clone-studio-web/.well-known/oauth-cimd.json",
+  "client_name": "Voice Clone Studio",
+  "client_uri": "https://tusharpatil2005.github.io/voice-clone-studio-web/",
+  "redirect_uris": ["https://tusharpatil2005.github.io/voice-clone-studio-web/"],
+  "token_endpoint_auth_method": "none",
+  "grant_types": ["authorization_code"],
+  "response_types": ["code"],
+  "scope": "openid profile"
+}

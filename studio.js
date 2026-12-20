@@ -65,6 +65,13 @@ for (const control of form.querySelectorAll('input[type="range"]')) {
 }
 updateCount();
 updateLanguage();
+if (form.hasAttribute("data-hosted")) {
+  import("./hosted-voice.js")
+    .then(({ setupHuggingFaceAccount }) => setupHuggingFaceAccount())
+    .catch(() => {
+      document.querySelector("#hf-account-status").textContent = "Hugging Face sign-in could not load.";
+    });
+}
 
 form.addEventListener("submit", async (event) => {
   event.preventDefault();

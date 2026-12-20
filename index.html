@@ -3,6 +3,7 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta http-equiv="Content-Security-Policy" content="connect-src 'self' https://huggingface.co https://resembleai-chatterbox-multilingual-tts.hf.space; form-action 'self'; base-uri 'self'">
   <title>Voice Clone Studio</title>
   <link rel="stylesheet" href="./studio.css">
   <script type="module" src="./studio.js"></script>
@@ -14,6 +15,10 @@
       <p>Turn your text into speech using a voice you provide.</p>
     </header>
 
+    <div class="cloud-account">
+      <button id="hf-account-action" type="button" disabled>Sign in with Hugging Face</button>
+      <p id="hf-account-status" role="status">Guest mode: 2 min of GPU time per day.</p>
+    </div>
     <form id="studio" class="panel" data-hosted>
       <div class="field">
         <div class="field-heading">
