@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Voice Clone Studio</title>
+  <link rel="stylesheet" href="./studio.css">
+  <script type="module" src="./studio.js"></script>
+</head>
+<body>
+  <main>
+    <header>
+      <h1>Voice Clone Studio</h1>
+      <p>Turn your text into speech using a voice you provide.</p>
+    </header>
+
+    <form id="studio" class="panel" data-hosted>
+      <div class="field">
+        <div class="field-heading">
+          <label for="script">Text to speak</label>
+          <span id="count">0 / 1000</span>
+        </div>
+        <textarea id="script" name="text" maxlength="1000" rows="6"
+                  placeholder="नमस्ते! आज हम एक नई कहानी सुनेंगे।" required></textarea>
+      </div>
+      <div class="options">
+        <div class="field">
+          <label for="reference">Reference voice</label>
+          <input id="reference" name="reference" type="file" accept=".wav,.mp3,.flac,.ogg"
+                 aria-describedby="clip-help cloud-help" required>
+          <small id="clip-help">Use 10–15 seconds of clear speech in WAV, MP3, FLAC or OGG.</small>
+        </div>
+        <div class="field">
+          <label for="language">Spoken language</label>
+          <select id="language" name="language" aria-describedby="language-help">
+            <option value="hi">Hindi · हिन्दी</option>
+            <option value="hinglish">Hinglish · Hindi + English</option>
+            <option value="en">English</option>
+          </select>
+          <small id="language-help">For Hindi, type in देवनागरी.</small>
+        </div>
+      </div>
+      <fieldset class="voice-controls">
+        <legend>Voice adjustments</legend>
+        <div class="adjustments">
+          <div class="field">
+            <div class="field-heading">
+              <label for="speed">Speaking speed</label>
+              <output id="speed-value" for="speed">1.00×</output>
+            </div>
+            <input id="speed" name="speed" type="range" min="0.75" max="1.5" step="0.05" value="1">
+          </div>
+          <div class="field">
+            <div class="field-heading">
+              <label for="pitch">Pitch</label>
+              <output id="pitch-value" for="pitch">0 st</output>
+            </div>
+            <input id="pitch" name="pitch" type="range" min="-4" max="4" step="1" value="0">
+          </div>
+          <div class="field">
+            <div class="field-heading">
+              <label for="expression">Expressiveness</label>
+              <output id="expression-value" for="expression">50%</output>
+            </div>
+            <input id="expression" name="expression" type="range" min="0.2" max="1" step="0.1" value="0.5">
+          </div>
+        </div>
+      </fieldset>
+      <button id="generate" type="submit">Generate voice</button>
+      <p id="cloud-help" class="cloud-help">Text and reference audio are sent to the <a href="https://huggingface.co/spaces/ResembleAI/Chatterbox-Multilingual-TTS" target="_blank" rel="noopener noreferrer">shared Chatterbox Space</a>. Its free usage limits apply.</p>
+      <p id="status" role="status" hidden></p>
+    </form>
+
+    <section id="result" class="panel output" aria-labelledby="output-title" hidden>
+      <h2 id="output-title">Generated audio</h2>
+      <div class="playback">
+        <audio id="player" controls preload="metadata" aria-label="Generated speech"></audio>
+        <a id="download" download="voice-clone.wav">Download WAV</a>
+      </div>
+    </section>
+  </main>
+</body>
+</html>

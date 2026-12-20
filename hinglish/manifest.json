@@ -1,0 +1,59 @@
+{
+ "format": "bhashacore-bundle/1",
+ "name": "AksharaLP-1M-v2",
+ "note": "AksharaLP-1M-v2 v2.0.0",
+ "files": {
+  "model": "xlit.q4",
+  "lex": null,
+  "lm": null,
+  "params": "params.json",
+  "lid": null,
+  "loan": null,
+  "natural": null
+ },
+ "sizes": {
+  "params.json": {
+   "bytes": 14780,
+   "gz": 6367,
+   "sha256": "1dc58564cd649278c819641a65141e9e96a42f3fc7fba555b9072628674c2935"
+  },
+  "xlit.q4": {
+   "bytes": 588891,
+   "gz": 543838,
+   "sha256": "652eafe0c1e2b46fec85663825621284f0a5911f2d7cc6e13b1182ce47cd9803"
+  }
+ },
+ "model_name": "AksharaLP-1M-v2",
+ "version": "2.0.0",
+ "dict_name": "dict-3M",
+ "packs": {
+  "dict": {
+   "dir": "dict/",
+   "name": "dict-3M",
+   "files": {
+    "lex": "lex.bin",
+    "lm": "lm.bin",
+    "params": "params.json"
+   },
+   "sizes": {
+    "lex.bin": {
+     "bytes": 11675371,
+     "gz": 6472998,
+     "sha256": "73bd5436b77db4ee433c564521f19a2b78cb6a45c429f274d43bef909708347f"
+    },
+    "lm.bin": {
+     "bytes": 3913284,
+     "gz": 869227,
+     "sha256": "254e34abe7c1e6ed82f74d5cbf175aba1aedbee316363fe2a67e06291ba589ee"
+    },
+    "params.json": {
+     "bytes": 27828,
+     "gz": 11868,
+     "sha256": "6d60eaf2b4e89a847a750a226680021460e454c6d1a06070a56e8f8664500565"
+    }
+   },
+   "bytes": 15616483,
+   "gz": 7354093
+  }
+ }
+}
